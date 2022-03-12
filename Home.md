@@ -18,16 +18,22 @@ https://docs.gradle.org/current/samples/sample_building_java_applications.html
 >* https://docs.gradle.org/current/userguide/core_dependency_management.html
 
 https://docs.gradle.org/current/userguide/core_dependency_management.html
+
 Step-2
 https://docs.gradle.org/current/userguide/building_java_projects.html
+
 **Reading: What are plugins**
 > *https://plugins.gradle.org/plugin/org.springframework.boot
+
 **Reading: Gradle Tasks**
 > *https://www.tutorialspoint.com/gradle/gradle_tasks.htm
+
 **Reading: Sub-Projects**
 > *https://docs.gradle.org/current/userguide/plugins.html#sec:subprojects_plugins_dsl
+
 **Reading Multi-Module Projects**
 > *https://docs.gradle.org/current/userguide/multi_project_builds.html#multi_project_builds
+
 **Step-3**
 > A SpringBoot Java Project
 > An Angular Project
