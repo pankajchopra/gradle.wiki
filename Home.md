@@ -1,4 +1,5 @@
-# Welcome to the Gradle wiki!
+                                        #Welcome to the Gradle wiki!
+                                          #Learn By Doing
 
 * **Gradle Vs Maven:** 
 > * https://www.tutorialspoint.com/gradle/index.htm
@@ -7,8 +8,6 @@
 
 * User Guide: 
 > * https://docs.gradle.org/current/userguide/what_is_gradle.html
-
-                 **Learn By Doing**
 
 **Building Java Projects:**
 
